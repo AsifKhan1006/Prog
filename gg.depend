@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1770357562 source:d:\cse tutorial soft\c 1\gg\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
+1769604140 source:d:\cse tutorial soft\c 1\gg\asif.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
